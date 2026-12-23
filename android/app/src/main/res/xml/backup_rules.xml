@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ZATCA secrets (Keystore-encrypted) never enter Android cloud backup. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="zatca_secure.xml" />
+</full-backup-content>

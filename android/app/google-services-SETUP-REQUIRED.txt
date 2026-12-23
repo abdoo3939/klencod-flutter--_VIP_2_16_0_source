@@ -1,0 +1,16 @@
+⚠️ هذا الملف يجب استبداله بملف google-services.json الحقيقي من Firebase Console.
+
+خطوات الحصول على الملف:
+1. اذهب إلى https://console.firebase.google.com/
+2. أنشئ مشروعاً جديداً أو اختر مشروعاً موجوداً
+3. اضغط على "Add app" > "Android"
+4. Package name: com.abdinet.app
+5. حمّل ملف google-services.json
+6. ضع الملف في: android/app/google-services.json (بدل هذا الملف)
+
+ثم في Firebase Console:
+- فعّل Authentication > Google Sign-In
+- انسخ SHA-1 fingerprint من:
+  cd /storage/internal_new/project/app
+  keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android
+  أضف SHA-1 في Firebase Console > Project Settings > Your Apps > Android App
